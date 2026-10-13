@@ -38,10 +38,13 @@ createPlatform(1110, 500, 100, 50);
 createPlatform(600, 700, 40, 50);
 createPlatform(1300, 700, 40, 50);
 createPlatform(1300, 500, 20, 30);
-    // TODO 3 - Create Collectables 
+createPlatform(1200, 400, 60, 60); 
+createPlatform(700, 600, 70, 70); 
+
+// TODO 3 - Create Collectables 
     createCollectable("diamond", 1000, 300);
     createCollectable("steve", 1350, 600);
-
+    createCollectable("grace", 1200, 600);
 
     
     // TODO 4 - Create Cannons
